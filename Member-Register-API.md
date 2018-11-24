@@ -14,7 +14,10 @@
 ```
 
 ### Response
-- status code: 204
+- status code: 200
+- body
+```json
+```
 
 ### 참고사항
 - 회원가입시 회원의 상태는 default로 ACTIVATED 입니다.
