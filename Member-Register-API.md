@@ -1,1 +1,21 @@
-wait..
+## Member Register API
+
+### Request
+- endpoint: POST /api/register/member
+- body:
+```json
+{
+  "name": "name",
+  "email": "email",
+  "password": "password",
+  "team": "backend",
+  "base_number": "6"
+}
+```
+
+### Response
+- status code: 204
+
+### 참고사항
+- 회원가입시 회원의 상태는 default로 ACTIVATED 입니다.
+- 회원가입시 회원의 role은 default로 MEMBER입니다.
