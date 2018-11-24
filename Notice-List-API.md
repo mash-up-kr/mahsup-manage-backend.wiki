@@ -34,3 +34,6 @@
 ### 참고사항
 - latitude, longtitude값은 소수 여섯째자리까지 반올림 한 값.
 - 리스트는 항상 공지한 시간 순으로 정렬됨.
+
+## Exception
+wait..
