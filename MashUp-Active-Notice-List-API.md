@@ -12,7 +12,7 @@
     "id": 1,
     "title": "title",
     "content": "content",
-    "meeting_date": "2018-11-25T00:00:00",
+    "meeting_at": "2018-11-25T00:00:00",
     "location": {
       "description": "description",
       "latitude": 127.012313,
@@ -24,7 +24,7 @@
     "id": 2,
     "title": "title2",
     "content": "content2",
-    "meeting_date": "2018-11-25T00:00:00",
+    "meeting_at": "2018-11-25T00:00:00",
     "location": {
       "description": "description2",
       "latitude": 127.012313,
