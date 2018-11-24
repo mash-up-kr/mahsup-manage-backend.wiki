@@ -16,7 +16,6 @@
 {
   "name": "name",
   "email": "email",
-  "password": "password",
   "team": "BACKEND"
 }
 ```
