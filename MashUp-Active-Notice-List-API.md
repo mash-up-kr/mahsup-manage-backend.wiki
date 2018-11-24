@@ -1,7 +1,7 @@
 ## Active Notice List API
 
 ### Request
-- endpoint: GET /api/v1/active/notices?type={type}
+- endpoint: GET /api/v1/notice/active/list?type={type}
 
 ### Response
 - status code: 200
