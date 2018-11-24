@@ -37,6 +37,7 @@
 
 ### 참고사항
 - latitude, longtitude값은 소수 여섯째자리까지 반올림 한 값.
+- 지나지 않은 (현재 필요한)공지들만 조회
 
 ## Exception
 **wait....**
