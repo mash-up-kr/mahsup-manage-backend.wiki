@@ -20,7 +20,7 @@
   "name": "name",
   "email": "email",
   "password": "password",
-  "team": "BACKEND",
+  "team": "BACKEND"
 }
 
 ```### 참고사항
