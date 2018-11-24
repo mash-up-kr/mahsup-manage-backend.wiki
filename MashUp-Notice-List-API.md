@@ -1,7 +1,7 @@
 ## Notice List API
 
 ### Request
-- endpoint: GET /api/notice/list?type={type}&page={page}&size={size}
+- endpoint: GET /api/v1/notice/list?type={type}&page={page}&size={size}
 
 ### Response
 - status code: 200
