@@ -8,8 +8,8 @@
   "name": "name",
   "email": "email",
   "password": "password",
-  "team": "backend",
-  "base_number": "6"
+  "team": "BACKEND",
+  "base_number": 6
 }
 ```
 
