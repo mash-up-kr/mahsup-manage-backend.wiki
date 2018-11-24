@@ -90,7 +90,7 @@ public enum Team {
 ```java
 public enum NoticeType {
     
-    ALL(1, "전체"),
+    PUBLIC(1, "전체"),
     TEAM_STUDY(2, "팀 스터디"),
     PROJECT(3, "프로젝트");
 
