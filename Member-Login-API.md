@@ -1,7 +1,7 @@
 ## Member Login API
 
 ### Request
-- endpoint: POST /api/v1/mashup/login
+- endpoint: POST /api/v1/login
 - body:
 ```json
 {
