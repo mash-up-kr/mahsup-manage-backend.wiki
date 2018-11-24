@@ -4,6 +4,8 @@
 - endpoint: GET /api/notice/list?page={page}&size={size}
 
 ### Response
+- status code: 200
+- body
 ```json
 [
   {
