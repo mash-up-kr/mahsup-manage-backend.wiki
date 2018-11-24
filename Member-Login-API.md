@@ -13,6 +13,12 @@
 ### Response
 - status code: 200
 ```json
+{
+  "name": "name",
+  "email": "email",
+  "password": "password",
+  "team": "BACKEND",
+}
 ```
 
 ### 참고사항
