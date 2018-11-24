@@ -1,7 +1,7 @@
 ## Member Register API
 
 ### Request
-- endpoint: POST /api/register/member
+- endpoint: POST /api/v1/register/member
 - body:
 ```json
 {
